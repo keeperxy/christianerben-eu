@@ -38,9 +38,9 @@
     "clsx": "2.1.1",
     "docx": "9.16.2",
     "embla-carousel-react": "8.6.0",
-    "lucide-react": "1.85.0",
+    "lucide-react": "1.86.0",
     "lz-string": "1.5.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "pdf-lib": "1.17.1",
     "radix-ui": "1.8.1",
     "react": "19.3.1",
@@ -56,7 +56,7 @@
     "caniuse-lite": "1.0.30001829",
     "postcss": "8.5.34",
     "postcss-selector-parser": "7.2.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "source-map-js": "1.2.4"
   },
   "devDependencies": {
