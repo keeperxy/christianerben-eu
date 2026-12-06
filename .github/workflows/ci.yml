@@ -10,7 +10,7 @@ on:
 
 jobs:
   check:
-    runs-on: [self-hosted, bosgame-devbox]
+    runs-on: [self-hosted, Linux, X64, fleet-linux]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
