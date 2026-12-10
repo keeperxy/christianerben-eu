@@ -29,7 +29,7 @@
   "dependencies": {
     "@fontsource/inter": "5.3.1",
     "@fontsource/space-grotesk": "5.3.1",
-    "@hookform/resolvers": "7.0.12",
+    "@hookform/resolvers": "7.0.13",
     "@pdf-lib/fontkit": "1.1.1",
     "@react-pdf/renderer": "4.9.2",
     "buffer": "6.0.3",
@@ -47,7 +47,7 @@
     "react-dom": "19.3.1",
     "react-hook-form": "7.93.0",
     "react-icons": "5.7.0",
-    "resend": "6.43.0",
+    "resend": "6.43.1",
     "tailwind-merge": "3.7.3",
     "tailwindcss-animate": "1.0.7",
     "zod": "4.6.7"
