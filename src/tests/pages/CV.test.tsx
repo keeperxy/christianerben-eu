@@ -9,7 +9,7 @@ import type { SettingsContextType } from "@/contexts/settings-hook";
 import { generateCvDocx } from "@/components/cv/CVDocumentDocx";
 import { downloadCvFile } from "@/lib/cv-download";
 import { decodeCvData } from "@/lib/cv-data";
-import { renderWithSettings } from "@/test-utils";
+import { getFirstLabeledSelect, renderWithSettings } from "@/test-utils";
 
 const toast = vi.hoisted(() => vi.fn<(options: unknown) => void>());
 
@@ -316,7 +316,7 @@ describe("CV page", () => {
     }
 
     await user.click(await screen.findByRole("button", { name: "Skills" }));
-    await user.selectOptions(screen.getAllByRole("combobox", { name: "Level (1-5)" })[0], "2");
+    await user.selectOptions(getFirstLabeledSelect("Level (1-5)"), "2");
 
     expect(window.history.length).toBe(historyLength);
     expect(window.location.hash.startsWith("#data=")).toBe(true);
