@@ -1,8 +1,8 @@
 import React from "react";
-import { render } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { RouterContext } from "next/dist/shared/lib/router-context.shared-runtime";
 import type { NextRouter } from "next/router";
-import { vi } from "vitest";
+import { expect, vi } from "vitest";
 import {
   SettingsContext,
   type SettingsContextType,
@@ -58,4 +58,17 @@ export function renderWithSettings(
       </SettingsContext.Provider>
     </RouterContext.Provider>
   );
+}
+
+// Resolve one field without computing accessible names for every select in the editor.
+export function getFirstLabeledSelect(name: string) {
+  const label = screen.getAllByText<HTMLLabelElement>(name, { selector: "label" })[0];
+  const control = label.control;
+  if (!(control instanceof HTMLSelectElement)) {
+    throw new Error(`Expected a select labeled "${name}"`);
+  }
+  expect(control).toBeVisible();
+  expect(control).toHaveRole("combobox");
+  expect(control).toHaveAccessibleName(name);
+  return control;
 }
