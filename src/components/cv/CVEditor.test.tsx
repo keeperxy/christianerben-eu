@@ -6,7 +6,7 @@ import { describe, expect, it, vi } from "vitest";
 import CVEditor from "@/components/cv/CVEditor";
 import { siteContent, type SiteContent } from "@/content/content";
 import { isCustomCvData } from "@/lib/cv-data";
-import { renderWithSettings } from "@/test-utils";
+import { getFirstLabeledSelect, renderWithSettings } from "@/test-utils";
 
 const renderEditor = () => {
   const onChange = vi.fn<(data: SiteContent) => void>();
@@ -22,7 +22,7 @@ describe("CVEditor skills", () => {
     const { onChange, user } = renderEditor();
 
     await user.click(screen.getByRole("button", { name: "Skills" }));
-    const category = screen.getAllByRole("combobox", { name: "Category" })[0];
+    const category = getFirstLabeledSelect("Category");
     await user.selectOptions(category, "compliance");
 
     const changed = lastChange(onChange);
@@ -34,7 +34,7 @@ describe("CVEditor skills", () => {
     const { onChange, user } = renderEditor();
 
     await user.click(screen.getByRole("button", { name: "Skills" }));
-    const level = screen.getAllByRole("combobox", { name: "Level (1-5)" })[0];
+    const level = getFirstLabeledSelect("Level (1-5)");
     await user.selectOptions(level, "2");
 
     const changed = lastChange(onChange);
