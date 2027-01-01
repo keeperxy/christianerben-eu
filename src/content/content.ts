@@ -2008,8 +2008,8 @@ export const siteContent: SiteContent = {
       { label: { en: "Imprint", de: "Impressum" }, href: "/imprint" },
     ],
     lastUpdated: {
-      en: "Last updated: December 2026",
-      de: "Letzte Aktualisierung: Dezember 2026",
+      en: "Last updated: January 2027",
+      de: "Letzte Aktualisierung: Januar 2027",
     },
   },
   imprint: {
