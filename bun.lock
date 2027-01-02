@@ -5,7 +5,7 @@
     "": {
       "name": "christianerben-eu",
       "dependencies": {
-        "@fontsource/inter": "6.0.2",
+        "@fontsource/inter": "6.0.3",
         "@fontsource/space-grotesk": "6.0.2",
         "@hookform/resolvers": "7.1.2",
         "@pdf-lib/fontkit": "1.1.1",
@@ -14,7 +14,7 @@
         "caniuse-lite": "1.0.30001835",
         "class-variance-authority": "0.7.1",
         "clsx": "2.1.1",
-        "docx": "9.24.0",
+        "docx": "9.25.0",
         "embla-carousel-react": "8.6.0",
         "lucide-react": "1.98.0",
         "lz-string": "1.5.0",
@@ -78,7 +78,7 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.12", "", {}, "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="],
 
-    "@fontsource/inter": ["@fontsource/inter@6.0.2", "", {}, "sha512-lQb2D94cYgDZBCXDv8N9LUyogl7BaUOoCsn1moNssfGnNXQ0tb237OOjIor8CbF4j6i0QGPwn1pLi501eKofog=="],
+    "@fontsource/inter": ["@fontsource/inter@6.0.3", "", {}, "sha512-bec0XIIn0aTJnXLtQA29WYK8vowkie5Z1lId4mYznNr3YS/2sHQ4nr1/lFxKHnC82+rXoPwTCeA5POVi06knkw=="],
 
     "@fontsource/space-grotesk": ["@fontsource/space-grotesk@6.0.2", "", {}, "sha512-8gK8Ap75z//mHyxKNRoMByYel89sJ421bC9p1PDShgcqIWnrtr3PoSZOVSxVL/2OMxNBskpc5UR4D7EzWCTWgQ=="],
 
@@ -576,7 +576,7 @@
 
     "dfa": ["dfa@2.0.0", "", {}, "sha512-4Z/ig4JY/6CyXaPvkjuJu7q5+6SikugixA/1wf/52A9Z+WOJr8NFKd60pv6KCwsdVdDmCCE3JrGwPFYxNcw8xw=="],
 
-    "docx": ["docx@9.24.0", "", { "dependencies": { "@types/node": "^26.6.2", "fflate": "^0.8.3", "nanoid": "^6.0.1" } }, "sha512-D/oefE/0CF3p/lkRK/SUFEVbSkFCP168gZ1kInUgPyz6TY6H9vg4wzZOA74UsKdQ4RL/nu/QYU1WBvxU6xki/g=="],
+    "docx": ["docx@9.25.0", "", { "dependencies": { "@types/node": "^26.6.2", "fflate": "^0.8.3", "nanoid": "^6.0.1" } }, "sha512-Es6y22urwcMCYF1lhSyW7XOUovFWLuMPrnJQX+OHLI4FN5Pr48CfGmkIJPYyqFPOwuPNbXtpsMj89kcpkU6PHw=="],
 
     "dom-accessibility-api": ["dom-accessibility-api@0.5.16", "", {}, "sha512-X7BJ2yElsnOJ30pZF4uIIDfBEVgF4XEBxL9Bxhy6dnrm5hkzqmsWHGTiHqRiITNhMyFLyAiWndIJP7Z1NTteDg=="],
 
