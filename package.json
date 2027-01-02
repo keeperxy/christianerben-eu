@@ -27,7 +27,7 @@
     "verify:generated": "bun scripts/verify-generated.ts"
   },
   "dependencies": {
-    "@fontsource/inter": "6.0.2",
+    "@fontsource/inter": "6.0.3",
     "@fontsource/space-grotesk": "6.0.2",
     "@hookform/resolvers": "7.1.2",
     "@pdf-lib/fontkit": "1.1.1",
@@ -36,7 +36,7 @@
     "caniuse-lite": "1.0.30001835",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "docx": "9.24.0",
+    "docx": "9.25.0",
     "embla-carousel-react": "8.6.0",
     "lucide-react": "1.98.0",
     "lz-string": "1.5.0",
